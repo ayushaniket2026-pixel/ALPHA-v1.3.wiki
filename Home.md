@@ -1,0 +1,2 @@
+Welcome to the ALPHA-v1.3 wiki!
+ALPHA is a focused learning assistant built for CBSE and JEE Foundation students, including Narayana HSR resources. It brings together syllabus-aligned explanations, quick revision, practice questions, and a built-in doubt-solving AI to help students understand concepts clearly rather than just memorise. From CBSE chapters to competitive exam foundations, ALPHA supports study, doubt clearing, and exam readiness, all in one simple platform.
